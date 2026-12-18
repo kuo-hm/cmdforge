@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e2436"/>
+      <stop offset="100%" stop-color="#121622"/>
+    </linearGradient>
+    <linearGradient id="prompt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base squircle -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)"/>
+  <rect x="8.5" y="8.5" width="111" height="111" rx="25.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Top tab bar -->
+  <path d="M8 34 C8 19.6 19.6 8 34 8 L94 8 C108.4 8 120 19.6 120 34 L120 38 L8 38 Z" fill="#273047" fill-opacity="0.85"/>
+  <line x1="8" y1="38" x2="120" y2="38" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Two terminal tab pills -->
+  <rect x="20" y="16" width="38" height="16" rx="6" fill="#38bdf8" fill-opacity="0.24" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+  <circle cx="28" cy="24" r="2.5" fill="#38bdf8"/>
+  <rect x="34" y="22.5" width="17" height="3" rx="1.5" fill="#e2e8f0" fill-opacity="0.9"/>
+
+  <rect x="63" y="16" width="34" height="16" rx="6" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="70" y="22.5" width="20" height="3" rx="1.5" fill="#94a3b8" fill-opacity="0.7"/>
+
+  <!-- Prompt chevron '>' -->
+  <path d="M30 62 L52 76 L30 90" fill="none" stroke="url(#prompt)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Prompt underscore '_' -->
+  <line x1="60" y1="90" x2="88" y2="90" stroke="url(#prompt)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Forge spark diamond -->
+  <path d="M98 48 L102 58 L112 62 L102 66 L98 76 L94 66 L84 62 L94 58 Z" fill="url(#spark)"/>
+</svg>
